@@ -84,7 +84,7 @@ const onDrop = (e) => {
             </p>
 
             <span class="text-xs text-gray-400 text-center mt-2 leading-relaxed font-medium">
-                Format PDF, PNG, JPG, JPEG <br>
+                Format PDF<br>
                 Maks. 10MB
             </span>
         </div>
